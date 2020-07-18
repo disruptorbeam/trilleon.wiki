@@ -3,6 +3,7 @@
 The first full integration automation framework available in the Unity game engine.
 
 **Traditional QA Test Automation Framework**
+
 The Trilleon test automation framework is a comprehensive library of code built for C# in the Unity engine. Modeled after Selenium, it is the first comprehensive Unity toolset that allows you to build a traditional automation (integration) test framework.
 The Short and Sweet List – What do I get with Trilleon?
 
@@ -40,7 +41,7 @@ Other people have built frameworks around image recognition; programmatically co
 
 Enter Trilleon: With the new Disruptor Beam® framework, you will find the tried and true automation approaches of browser applications and standard native applications have been ported into the world of video game development.
 
-**Why Should I Use Trilleon?**
+##Why Should I Use Trilleon?
 Trilleon is modeled syntactically after Selenium, offering a multitude of tools built to interact with every aspect of your game, while remaining independent of the actual game code (with the exception of Page/Test Objects that wrap game code interactions in a single, organized place).
 Selenium relies heavily on open source support to develop and maintain driver executables. This means that an additional application needs to be run to broker interaction between a test suite and most browsers or applications.
 
@@ -60,7 +61,7 @@ Additionally, a Record and Playback tool has just been developed that catches au
 Try it out, and decide for yourself if you are ready to take advantage of the contribution to quality that a scalable automation test suite provides.
 Here is the initial trailer
 
-**Code Base**
+### **Code Base**
 _Easy Test Suite Set Up_
 Trilleon is very nearly plug-and-play. It can be as simple as dropping the automation folder into your Assets folder and inserting two lines of code to generate the Automation Custodian object on scene load, and to enable initialization of the framework. That's it; it takes two steps and 20 seconds to satisfy the minimum requirements needed to begin developing your new Trilleon automation framework!
 
