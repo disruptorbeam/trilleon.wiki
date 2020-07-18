@@ -8,6 +8,7 @@ The entire framework is available outside of the purview of a dll. You can revie
 It is important to note that third party dependencies exist in the "Xtra" folder, including TestRails and Pubnub. If you already have this logic in your game code, you may need to remove duplicate dll's and classes. Next, add this code to your game"s start-up script:
 
 **Code**
+
 `//Note: I recommend adding this condition at first just to be safe. As soon as you have a solution to prevent automation from being active on the production environment, remove this and implement that.`
 `if(Application.isEditor || Debug.isDebugBuild) {`
 `TrilleonAutomation.AutomationMaster.Initialize();`
