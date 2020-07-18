@@ -1,4 +1,4 @@
-**Welcome to Trilleon Built By DisruptorBeam®!**
+# Welcome to Trilleon Built By DisruptorBeam®!
 
 The first full integration automation framework available in the Unity game engine.
 
@@ -28,9 +28,8 @@ The Short and Sweet List – What do I get with Trilleon?
     Works In Both .Net 2.0 and .Net 2.0 (Subset)
     Considerate Of Earlier Unity Version Foibles (ex. No ForEach Usage)
 
-
-
-
+_Trilleon - Unity Integration Test Automation Framework (First Trailer)_
+https://www.youtube.com/watch?v=HokMoo8yifA&feature=emb_logo
 
 **What Are My Options?**
 Unity Test Tools is the only other full QA test integration framework available to Unity developers. However, it does not provide a substantial footing for development of traditional test automation suites. Unity Test Tools primarily allows you to build scenarios, and to test those scenarios around situations that approximate the game as a user would experience it. The ultimate result becomes an amalgamation of unit testing and automation testing. Additionally, the ability to run such automation outside of the Unity Editor (on devices, and playable builds), as part of an automatic build process, is limited or non-existent.
@@ -102,7 +101,7 @@ _Assistant_
 The Assistant is an Editor Window tool that allows you to select any game element in the Unity hierarchy view. The tool then displays all automation-relevant properties for the selected element; including references to this object in other object's MonoScripts. Using this information, you can select an action to take on it, and generate a line of Trilleon code to represent that action. In addition to the line of test code, a TestObject property is generated to make the code reusable. If no TestObject file exists for the current object's top level parent, then the code will offer to generate a file for you. See example trailer for this feature
 
 _Recorder_
-FULL SIZE DEMO GIF LINK: https://gifyu.com/images/RecordAndPlayback.gif Using the recorder, you can naturally play your game in the editor; all the while generating code for each action taken. When you are complete, you can insert the code into a test method, and replay the recorded test immediately.
+Using the recorder, you can naturally play your game in the editor; all the while generating code for each action taken. When you are complete, you can insert the code into a test method, and replay the recorded test immediately.
 
 _Dependency Web Viewer_
 View all tests marked with "DependencyWeb" attributes a visualized web of relationships that can be easily manipulated to see how tests depend on one another. See example trailer for this feature
