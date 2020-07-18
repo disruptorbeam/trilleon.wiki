@@ -2,6 +2,8 @@
 
 ## Explore The Nexus
 
+Video demo: https://www.youtube.com/watch?v=jAHFmVnG1Kk
+
 The Nexus is a hub where almost all Trilleon support content can be accessed and modified. It is designed as a Single Page Application (SPA). What this means is that many editor windows are instantly accessable from this hub. There is no need to work with multiple open windows at once. Loading of content is instantaneous. The design is simple and intuitive. Custom tooltips, enhances gui elements, and extended editor functionality are designed to make using Unity Editor div a better experience than the native functionality can provide.
 The Nexus can be accessed by shortcut using "option + shift + A". Alternatively, select the header dropdown titled, "Trilleon". Then select the Nexus option.
 
