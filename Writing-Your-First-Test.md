@@ -29,6 +29,8 @@ First, create a file under Automation > Game > Core > Tests. The file name must 
 `[Automation("Example Feature")]`
 `public IEnumerator MyFirstAutomationTestCanComplete() {`
 
+`yield return StartCoroutine(Q.assert.IsTrue(true, "This will pass."))'
+`yield return StartCoroutine(Q.assert.IsTrue(false, "This will fail."))'
 `yield return null;`
 
 `}`
