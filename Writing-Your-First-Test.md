@@ -1,6 +1,6 @@
 # Writing Your First Test
 
-First, create a file under Automation > Game > Core > Tests. The file name must end in"Tests". For example:"ExampleFeatureTests.cs". The following code can go into your new file.
+First, create a file under Automation > Game > Core > Tests. The file name must end in"Tests". For example:"ExampleFeatureTests.cs". The following code can go into your new file. Also, I highly recommend that you look at the example project and "game" provided at the top level of the repo to see extensive example tests of all kinds. 
 
 ## Code
 
@@ -29,8 +29,8 @@ First, create a file under Automation > Game > Core > Tests. The file name must 
 `[Automation("Example Feature")]`
 `public IEnumerator MyFirstAutomationTestCanComplete() {`
 
-`yield return StartCoroutine(Q.assert.IsTrue(true, "This will pass."))'
-`yield return StartCoroutine(Q.assert.IsTrue(false, "This will fail."))'
+`yield return StartCoroutine(Q.assert.IsTrue(true, "This will pass."));'
+`yield return StartCoroutine(Q.assert.IsTrue(false, "This will fail."));'
 `yield return null;`
 
 `}`
